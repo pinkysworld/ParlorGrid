@@ -31,7 +31,7 @@ Ab Fall 4 kommt eine zweite Denkebene hinzu: Für jede Akte gilt eine offen gena
 - **Fairer Einmalkauf**: Keine Werbung, keine Mikrotransaktionen, kein Abo.
 
 ### Feature-Liste (Kurzpunkte)
-- 120 handgeprüfte Krimi-Logikrätsel in 6 Kapiteln
+- 120 geprüfte Krimi-Logikrätsel in 6 Kapiteln
 - Garantiert ohne Raten lösbar (Solver-verifiziert)
 - Raffinierte Lügen-Mechanik ab Fall 4
 - Treppengitter mit Auto-✗, unbegrenztem Undo/Redo und Notizen
