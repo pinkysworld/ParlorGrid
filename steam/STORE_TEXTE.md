@@ -1,92 +1,122 @@
-# ParlorGrid — Steamworks Store-Texte (DE & EN, Entwurf)
+# ParlorGrid: Store-Texte DE/EN (Microsoft Store und Steam)
 
-> Status: Nicht veröffentlicht · Preisplanung: 6,99–7,99 € (Einmalkauf, werbefrei, kein Abo)
+Stand 24.12.2026. Nichts veröffentlicht. Alle Aussagen sind gegen das Spiel geprüft: 120 Fälle, 6 Etagen, 366 Tagesfälle,
+Lügen ab Fall 7 (Fälle 13–16 und 29–34 sind wieder ohne Lügen), Gitter 3×3 bis 5×5, keine Werbung, keine In-App-Käufe, keine Internetverbindung.
+Touch und Linux werden bewusst nicht beworben (nicht getestet bzw. kein Build).
 
----
+## Deutsch
 
-## Deutsch (DE)
+### Name
+ParlorGrid
 
-### Kurzbeschreibung (max. 300 Zeichen)
-<!-- Länge wird per Script geprüft -->
-120 Krimi-Logikrätsel im Art-déco-Grandhotel Marbrisa (1927). Kombiniere Verdächtige, Räume, Gegenstände und Uhrzeiten im Treppengitter, durchschaue geschickte Lügenregeln und überführe die schuldige Person – jeder Fall ist garantiert ohne Raten lösbar.
+### Kurzbeschreibung (Steam max. 300 Zeichen, Microsoft „Kurzbeschreibung“)
+120 Krimi-Logikrätsel im Grandhotel Marbrisa, 1927. Kombinieren Sie Verdächtige, Räume, Gegenstände und Uhrzeiten im Logikgitter, finden Sie heraus, wer lügt, und überführen Sie die schuldige Person. Jeder Fall ist ohne Raten lösbar.
 
-### Lange Beschreibung
-Willkommen im **Hotel Marbrisa**, Sommer 1927. Zwischen Rauchsalon, Wintergarten, Bootssteg und Dachterrasse geschehen rätselhafte Vorfälle – und jede Spur zählt.
+### Beschreibung
+Sommer 1927, Hotel Marbrisa an der Küste. Eine Partitur verschwindet, eine Schmuckschatulle steht offen, und fünf Gäste haben fünf verschiedene Erklärungen. Sie haben ein Logikgitter, einen Stapel Aussagen und die Frage: Wer war es?
 
-**ParlorGrid** ist ein Krimi-Logikrätselspiel für einen Spieler, bei dem reine Deduktion statt Zufall entscheidet. Jeder der **120 Fälle** besitzt genau eine gültige Lösung und wird vorab von einem automatischen Solver darauf geprüft, dass er sich **vollständig ohne Raten** herleiten lässt.
+ParlorGrid ist ein ruhiges Logikrätselspiel für eine Person. Sie lesen die Hinweise, schließen im Gitter Kombinationen aus und bestätigen andere, bis nur noch eine Lösung übrig bleibt. Dann erheben Sie Anklage.
 
-#### So funktioniert ein Fall
-Jede Akte verbindet Verdächtige mit Orten, Gegenständen und Uhrzeiten. Über ein übersichtliches **Treppengitter** schließt du Kombinationen aus (`✗`) oder bestätigst sie (`✓`), bis alle Zusammenhänge feststehen und du Anklage erheben kannst.
+ES WIRD GELOGEN
+Die ersten Fälle sind ehrlich. Ab Fall 7 kommen Lügen ins Spiel: Eine Regel verrät Ihnen, dass genau eine Person lügt oder dass die schuldige Person lügt. Wer lügt, sagt immer die Unwahrheit. Aus jeder Lüge wird so ein Hinweis.
 
-#### Wahrheit oder Täuschung: die Lügen-Mechanik
-Ab Fall 4 kommt eine zweite Denkebene hinzu: Für jede Akte gilt eine offen genannte Regel – zum Beispiel *„Genau eine Person lügt“* oder *„Die schuldige Person lügt, alle anderen sagen die Wahrheit“*. Jede Aussage einer verdächtigen Person ist dann entweder vollständig wahr oder vollständig falsch.
+OHNE RATEN
+Jeder Fall hat genau eine Lösung und wurde mit einem Prüfprogramm darauf kontrolliert, dass Logik allein zum Ziel führt. Wenn Sie feststecken, erklärt die Hilfe den nächsten logischen Schritt, statt nur die Lösung zu zeigen.
 
-#### Umfang & Komfort
-- **120 Fälle in 6 Kapiteln** (Etagen des Hotels) mit steigender Größe von 3×3 bis 5×5 (plus kostenlose Demo mit 10 Fällen).
-- **100 % ohne Raten lösbar**: Jeder Fall ist mathematisch eindeutig und per Logik-Propagation verifiziert.
-- **Lügen-Mechanik**: Öffentliche Regeln machen falsche Aussagen zum zentralen Rätselwerkzeug.
-- **Treppengitter mit Komfortfunktionen**: Klick-Zyklus (`leer → ✗ → ✓`), optionales Auto-`✗`, unbegrenztes Rückgängig/Wiederholen, abhakbare Hinweise und freie Fallnotizen.
-- **Flexible Steuerung**: Maus, Tastatur (Pfeiltasten, Leertaste, X, Strg/Cmd+Z) und Touch-Unterstützung.
-- **Art-déco-Atmosphäre**: Nachtblau, Messing und Creme mit stilisierten Scherenschnitt-Porträts.
-- **Fairer Einmalkauf**: Keine Werbung, keine Mikrotransaktionen, kein Abo.
+DAS ERWARTET SIE
+• 120 Fälle auf sechs Hoteletagen, von drei Verdächtigen mit drei Kategorien bis fünf mit fünf
+• ein Fall des Tages für jeden Tag des Jahres
+• Hilfe, die den nächsten Schritt begründet
+• Rückgängig ohne Limit, automatische Kreuze, abhakbare Hinweise und Notizen
+• Maus, Tastatur oder Gamepad
+• ruhige Musik, Art-déco-Gestaltung
+• komplett auf Deutsch und Englisch
+• einmal kaufen: keine Werbung, keine In-App-Käufe, offline spielbar
 
-### Feature-Liste (Kurzpunkte)
-- 120 geprüfte Krimi-Logikrätsel in 6 Kapiteln
-- Garantiert ohne Raten lösbar (Solver-verifiziert)
-- Raffinierte Lügen-Mechanik ab Fall 4
-- Treppengitter mit Auto-✗, unbegrenztem Undo/Redo und Notizen
-- Maus-, Tastatur- und Touch-Steuerung
-- Komplett zweisprachig (Deutsch & Englisch)
-- Art-déco-Design im Hotel Marbrisa (1927)
+### Produktfeatures (Microsoft, je max. 200 Zeichen)
+1. 120 Krimi-Logikrätsel auf sechs Hoteletagen
+2. Ein Fall des Tages für jeden Tag des Jahres
+3. Lügenregeln ab Fall 7: Wer lügt, liefert auch Hinweise
+4. Jeder Fall hat genau eine Lösung und ist ohne Raten lösbar
+5. Hilfe, die den nächsten logischen Schritt erklärt
+6. Rückgängig ohne Limit, automatische Kreuze, Notizen
+7. Maus, Tastatur oder Gamepad
+8. Keine Werbung, keine In-App-Käufe, offline spielbar
 
-### Vorgeschlagene Steam-Tags
-`Logic` · `Puzzle` · `Detective` · `Mystery` · `Deduction` · `Singleplayer` · `2D` · `1920s` · `Casual` · `Indie` · `Tabletop` · `Crime`
+### Suchbegriffe (Microsoft: höchstens 7 Begriffe, zusammen höchstens 21 Wörter)
+Logikrätsel; Logical; Zebrarätsel; Krimi Rätsel; Detektivspiel; Denkspiel; Logikgitter
 
-### Systemanforderungen (Entwurf)
-- **Minimum (Windows):** Windows 10 (64-Bit) · Dual-Core-CPU 2.0 GHz · 2 GB RAM · OpenGL 3.3 / Vulkan-fähige GPU · 250 MB Speicherplatz
-- **Minimum (macOS):** macOS 12 Monterey (Apple Silicon oder Intel) · 2 GB RAM · Metal-fähige GPU · 250 MB Speicherplatz
-- **Minimum (Linux):** 64-Bit-Distribution (z. B. Ubuntu 22.04) · Dual-Core-CPU · 2 GB RAM · Vulkan / OpenGL 3.3 · 250 MB Speicherplatz
+### Versionshinweise 1.0.0
+Erste Version.
 
----
+### Bildunterschriften
+1. Hinweise lesen, im Gitter kombinieren
+2. Sechs Hoteletagen und ein Fall des Tages
+3. Große Fälle mit fünf Verdächtigen und Motiven
+4. Die Hilfe begründet den nächsten Schritt
+5. Fall aufgeklärt: wer es war und wer gelogen hat
+6. Zwanzig Fälle je Etage
+7. Wer war es? Erheben Sie Anklage
+8. Leichter Einstieg mit kleinen Gittern
 
-## English (EN)
+## English
 
-### Short Description (max. 300 characters)
-120 mystery logic puzzles set in the 1927 Art Deco Hotel Marbrisa. Cross-reference suspects, rooms, items, and times on a staircase grid, expose calculated lies using public case rules, and name the culprit — every puzzle is verified solvable without guessing.
+### Name
+ParlorGrid
 
-### Long Description
-Welcome to **Hotel Marbrisa**, summer 1927. Between the Smoking Lounge, Conservatory, Boat Pier, and Rooftop Terrace, curious incidents unfold — and every detail matters.
+### Short description
+120 mystery logic puzzles at the Grand Hotel Marbrisa, 1927. Match suspects, rooms, items and times on a logic grid, work out who is lying, and name the culprit. Every case can be solved without guessing.
 
-**ParlorGrid** is a single-player mystery logic puzzle game built around pure deduction. Every one of the **120 cases** has a single unique solution and is verified by an automated solver to be **100% solvable without guessing**.
+### Description
+Summer 1927, Hotel Marbrisa on the coast. A score has vanished, a jewelry box stands open, and five guests have five different explanations. You have a logic grid, a stack of statements and one question: who did it?
 
-#### How Each Case Works
-Every file links suspects with locations, items, and timestamps. Using a clean **staircase logic grid**, you eliminate impossible pairs (`✗`) and lock in confirmed connections (`✓`) until you are ready to make your accusation.
+ParlorGrid is a calm single-player logic puzzle game. Read the clues, rule out combinations on the grid and confirm others until only one solution remains. Then make your accusation.
 
-#### Truth & Deception: The Lie Mechanic
-Starting in Case 4, a second layer of deduction enters play: each file states an explicit rule — such as *"Exactly one person lies"* or *"The guilty person lies, everyone else tells the truth."* Every statement from a suspect is either wholly true or wholly false.
+SOMEONE IS LYING
+The first cases are honest. From Case 7 on, lies come into play: a rule tells you that exactly one person lies, or that the guilty person lies. A liar never tells the truth, so every lie becomes a clue.
 
-#### Content & Quality-of-Life Features
-- **120 cases across 6 chapters** (floors of the hotel), scaling from 3×3 to 5×5 (plus a 10-case demo).
-- **Zero guessing**: Every case is mathematically unique and verified by a propagation solver.
-- **Public lie rules**: Turn deceptive statements into decisive logical clues.
-- **Thoughtful staircase grid**: Click cycle (`empty → ✗ → ✓`), optional Auto-`✗`, unlimited undo/redo, checkable clues, and persistent case notes.
-- **Play your way**: Full mouse, keyboard (arrow keys, Space, X, Ctrl/Cmd+Z), and touch support.
-- **1920s Art Deco aesthetic**: Midnight blue, brass, and cream with crisp silhouette portraits.
-- **Fair one-time purchase**: No ads, no microtransactions, no subscription.
+NO GUESSING
+Every case has exactly one solution and was checked by a solver to make sure logic alone gets you there. If you are stuck, the hint explains the next logical step instead of just showing the answer.
 
-### Feature List (Bullet Points)
-- 120 verified mystery logic puzzles across 6 chapters
-- Guaranteed solvable without guessing
-- Truth-and-lies mechanic with explicit case rules
-- Staircase grid with Auto-✗, unlimited undo/redo, and notes
-- Mouse, keyboard, and touch controls
-- Full English & German localization
-- 1927 Art Deco Hotel Marbrisa setting
+WHAT YOU GET
+• 120 cases on six hotel floors, from three suspects and three categories up to five of each
+• a Daily Case for every day of the year
+• hints that explain the next step
+• unlimited undo, automatic crosses, checkable clues and notes
+• mouse, keyboard or gamepad
+• calm music and Art Deco design
+• fully playable in English and German
+• buy once: no ads, no in-app purchases, playable offline
 
-### Suggested Steam Tags
-`Logic` · `Puzzle` · `Detective` · `Mystery` · `Deduction` · `Singleplayer` · `2D` · `1920s` · `Casual` · `Indie` · `Tabletop` · `Crime`
+### Product features
+1. 120 mystery logic puzzles on six hotel floors
+2. A Daily Case for every day of the year
+3. Lie rules from Case 7 on: liars give you clues too
+4. Every case has exactly one solution and needs no guessing
+5. Hints that explain the next logical step
+6. Unlimited undo, automatic crosses and notes
+7. Mouse, keyboard or gamepad
+8. No ads, no in-app purchases, playable offline
 
-### System Requirements (Draft)
-- **Minimum (Windows):** Windows 10 (64-bit) · Dual-core CPU 2.0 GHz · 2 GB RAM · OpenGL 3.3 / Vulkan compatible GPU · 250 MB available space
-- **Minimum (macOS):** macOS 12 Monterey (Apple Silicon or Intel) · 2 GB RAM · Metal compatible GPU · 250 MB available space
-- **Minimum (Linux):** 64-bit Linux (e.g. Ubuntu 22.04) · Dual-core CPU · 2 GB RAM · Vulkan / OpenGL 3.3 · 250 MB available space
+### Search terms
+logic grid puzzle; logic puzzle; zebra puzzle; mystery puzzle; detective game; deduction game; brain teaser
+
+### What's new in 1.0.0
+First release.
+
+### Captions
+1. Read the clues, combine them on the grid
+2. Six hotel floors and a Daily Case
+3. Large cases with five suspects and motives
+4. Hints explain the next step
+5. Case solved: who did it and who lied
+6. Twenty cases on every floor
+7. Who did it? Make your accusation
+8. An easy start with small grids
+
+## Nur Steam
+- Tags: Logic, Puzzle, Detective, Mystery, Investigation, Singleplayer, 2D, Casual, Relaxing, Crime
+- Demo: 10 Fälle (eigene Demo-App). Nur auf Steam erwähnen, im Microsoft Store gibt es keine Demo.
+- KI-Angabe (Pflichtfeld „AI Generated Content Disclosure“, vorab erzeugte Inhalte): „Music, sound effects, key art and parts of the texts and code were created with the help of generative AI tools and reviewed by the developer. The game does not generate content at runtime.“
+- Systemanforderungen Windows: Windows 10 64-Bit, Zweikernprozessor 2 GHz, 2 GB RAM, Grafik mit OpenGL 3.3, 200 MB Speicher
+- Systemanforderungen macOS: macOS 11, Apple Silicon oder Intel, 2 GB RAM, 200 MB Speicher (App ist noch nicht notarisiert)
