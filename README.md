@@ -5,7 +5,9 @@ Statische Landingpage (GitHub Pages) und Steamworks-Store-Paket für **ParlorGri
 ## Struktur / Structure
 
 - `index.html`, `en/index.html` — Zweisprachige Landingpage (DE / EN), ohne Tracker, ohne externe Skripte oder Webfonts
-- `style.css` — Art-déco-Stylesheet (Nachtblau, Messing, Creme) mit Systemschriften
+- `style.css` — Art-déco-Stylesheet (Nachtblau, Messing, Creme), Schriften wie im Spiel lokal in `assets/fonts/` (Libre Caslon Text, Inter; OFL)
+- `fall.js` — Fall 1 zum Ausprobieren; Texte und Lösung aus `game/cases/case_001.json`
+- `assets/art/`, `assets/shots/` — Bilder und Bildschirmfotos aus dem Spiel (WebP)
 - `impressum.html`, `privacy.html` — Platzhalter-Seiten mit TODO-Hinweisen (`mip@gmx.biz`)
 - `assets/` — Icon, Favicons (`favicon.ico`, `favicon.png`, `apple-touch-icon.png`), Open-Graph-Bild (`og-image.png`, 1200×630) und Spiel-Screenshots (`assets/screenshots/`)
 - `steam/` — Store-Texte (`STORE_TEXTE.md`, DE/EN) und gerenderte Steamworks-Kapselbilder (`header.png`, `small.png`, `main.png`, `vertical.png`, `library_capsule.png`, `library_hero.png`, `logo.png`)

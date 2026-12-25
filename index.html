@@ -28,147 +28,172 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
   <link rel="stylesheet" href="style.css">
+  <script defer src="fall.js"></script>
 </head>
-<body>
+<body class="home">
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand-link" href="index.html">
-        <img class="brand-icon" src="assets/icon.png" alt="ParlorGrid Icon" width="36" height="36">
+        <img class="brand-icon" src="assets/icon.png" alt="" width="36" height="36">
         <span class="brand-name">ParlorGrid</span>
       </a>
       <nav class="nav-links" aria-label="Hauptnavigation">
-        <a href="#features">Features</a>
-        <a href="#screenshots">Einblicke</a>
-        <a href="#release">Release</a>
-        <div class="lang-switch" aria-label="Sprache wählen">
-          <span class="active">DE</span>
-          <a href="en/index.html" hreflang="en" lang="en">EN</a>
-        </div>
+        <a href="#fall">Fall 1 lösen</a><a href="#screenshots">Einblicke</a><a href="#haus">Das Hotel</a><a href="#release">Release</a>
+        <div class="lang-switch" role="group" aria-label="Sprache wählen"><span class="active" aria-current="true">DE</span><a href="en/index.html" hreflang="en" lang="en">EN</a></div>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="ankunft">
+      <img class="kueste" src="assets/art/hotel.webp" alt="" width="1672" height="941" fetchpriority="high">
       <div class="container">
-        <div class="hero-frame">
-          <p class="hero-eyebrow">Hotel Marbrisa · Küste · 1927</p>
-          <div class="hero-logo-lockup">
-            <img class="hero-icon" src="assets/icon.png" alt="ParlorGrid Wappen-Icon" width="112" height="112">
-            <h1 class="hero-title">ParlorGrid</h1>
-          </div>
-          <div class="deco-divider" aria-hidden="true">
-            <span class="deco-diamond"></span>
-          </div>
-          <p class="hero-subtitle">
-            Ein Krimi-Logikrätselspiel für einen Spieler. Kombiniere Verdächtige, Orte, Gegenstände und Uhrzeiten im Treppengitter, entlarve falsche Aussagen und überführe die schuldige Person — in 120 Fällen, komplett ohne Raten lösbar.
-          </p>
-          <div class="hero-meta">
-            <span><strong>120</strong> Fälle in 6 Kapiteln</span>
-            <span><strong>100 %</strong> ohne Raten lösbar</span>
-            <span><strong>6,99–7,99 €</strong> geplanter Einmalkauf · Werbefrei</span>
-          </div>
-          <div id="release" class="cta-row">
-            <!-- TODO-STEAM-URL: Sobald die Steam-Store-Seite live ist, diesen Platzhalter durch einen echten Link zur Steam-App-Seite ersetzen. -->
-            <button type="button" class="store-btn store-btn--soon" disabled aria-disabled="true">
-              <span>Bald auf Steam</span>
-              <span class="store-badge">In Vorbereitung</span>
-            </button>
-            <!-- TODO-MS-STORE-URL: Sobald die Microsoft-Store-Seite live ist, diesen Platzhalter durch einen echten Link ersetzen. -->
-            <button type="button" class="store-btn store-btn--soon" disabled aria-disabled="true">
-              <span>Bald im Microsoft Store</span>
-              <span class="store-badge">In Vorbereitung</span>
-            </button>
-          </div>
-        </div>
+        <h1>ParlorGrid</h1>
+        <p class="ort">Hotel Marbrisa, 1927</p>
+        <p class="worum">Ein Krimi-Logikrätselspiel für einen Spieler. Du kombinierst Verdächtige, Orte, Gegenstände und Uhrzeiten im Treppengitter, entlarvst falsche Aussagen und überführst die schuldige Person.</p>
+        <a class="zum-fall" href="#fall">Den ersten Fall gleich hier lösen</a>
+        <ul class="bald">
+          <!-- TODO-STEAM-URL: Sobald die Steam-Store-Seite live ist, diesen Platzhalter durch einen echten Link zur Steam-App-Seite ersetzen. -->
+          <li><span>Bald auf Steam</span> <em>In Vorbereitung</em></li>
+          <!-- TODO-MS-STORE-URL: Sobald die Microsoft-Store-Seite live ist, diesen Platzhalter durch einen echten Link ersetzen. -->
+          <li><span>Bald im Microsoft Store</span> <em>In Vorbereitung</em></li>
+        </ul>
       </div>
     </section>
 
-    <section class="section" aria-label="Eckdaten">
-      <div class="container">
-        <div class="facts-box">
-          <div class="fact-item">
-            <strong>120 Fälle</strong>
-            <span>6 Kapitel (Etagen des Hotels) + Demo mit 10 Fällen</span>
-          </div>
-          <div class="fact-item">
-            <strong>Ohne Raten</strong>
-            <span>Jeder Fall ist durch reine Logik eindeutig deduzierbar</span>
-          </div>
-          <div class="fact-item">
-            <strong>Lügen-Regeln</strong>
-            <span>Öffentliche Regeln entlarven wahre &amp; falsche Aussagen</span>
-          </div>
-          <div class="fact-item">
-            <strong>Einmalkauf</strong>
-            <span>geplant 6,99–7,99 € · Kein Abo · Keine Werbung</span>
-          </div>
-        </div>
+    <section class="post container" id="features">
+      <blockquote class="brief">
+        <p class="briefkopf"><b>Hotel Marbrisa</b><span>Direktion</span></p>
+        <p>Willkommen im Marbrisa.</p><p>Das Haus ist ausgebucht, der Sommer heiß, und seit einer Woche verschwinden Dinge. Kleinigkeiten, sagen die Gäste. Ich zähle zwanzig davon.</p><p>Finden Sie heraus, wer dahintersteckt. Glauben Sie den Gästen, solange es geht. Es geht erfahrungsgemäß nicht lange.</p>
+        <p class="gez">Odile Brandt, Direktorin</p>
+      </blockquote>
+      <div class="dazu">
+        <h2>Post von der Direktorin</h2>
+        <p>Mit diesem Brief beginnt das Spiel. Danach liegen 120 Fälle in sechs Kapiteln vor dir, eines je Etage. In jedem Fall steckt genau eine gültige Zuordnung: wer wo war, mit welchem Gegenstand und zu welcher Uhrzeit.</p><p>Du findest sie durch Ausschluss, Reihenfolge und Raumnachbarschaft. Raten musst du nie: Ein automatischer Solver hat jedes Rätsel auf Eindeutigkeit und Lösbarkeit geprüft.</p>
       </div>
     </section>
 
-    <section id="features" class="section">
+    <section class="tresen" id="fall">
       <div class="container">
-        <h2 class="section-heading">Was ParlorGrid auszeichnet</h2>
-        <p class="section-lead">
-          Klare Deduktion statt Zufall: Jedes Rätsel wird von einem automatischen Solver auf Eindeutigkeit und Lösbarkeit ohne Raten geprüft.
-        </p>
-        <div class="features-grid">
-          <article class="feature-card">
-            <span class="feature-tag">01 · Reines Logikprinzip</span>
-            <h3>Ohne Raten lösbar</h3>
-            <p>
-              Jeder Fall besitzt genau eine gültige Zuordnung aus Verdächtigen, Orten, Gegenständen und Uhrzeiten. Alle Hinweise greifen per Ausschluss, Reihenfolge und Raumnachbarschaft ineinander.
-            </p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-tag">02 · Wahrheit &amp; Täuschung</span>
-            <h3>Die Lügen-Mechanik</h3>
-            <p>
-              Ab Fall 7 wird gelogen: mal genau eine Person, mal die schuldige, mal eine unschuldige, mal zwei zugleich. Die Regel steht in jeder Akte. Mit der Annahme-Funktion probierst du aus, was wäre, wenn jemand lügt.
-            </p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-tag">03 · Art-déco-Kulisse</span>
-            <h3>Hotel Marbrisa, 1927</h3>
-            <p>
-              Vom Bootssteg über den Rauchsalon bis zur Dachterrasse: sechs Kapitel mit steigendem Umfang (3×3 bis 5×5) in Nachtblau, Messing und Creme, mit zwölf Porträts, Briefen der Direktorin und einer Auflösung zu jedem Fall.
-            </p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-tag">04 · Komfortable Bedienung</span>
-            <h3>Treppengitter &amp; Werkzeuge</h3>
-            <p>
-              Klick-Zyklus (leer → ✗ → ✓), optionales Auto-✗, unbegrenztes Rückgängig/Wiederholen, abhakbare Hinweise, Notizen und eine Hilfe, die den nächsten Schritt begründet. Mit vier Schriftgrößen, spielbar mit Maus, Tastatur oder Gamepad.
-            </p>
-          </article>
-        </div>
+        <div class="ansage"><h2>Fall 1 liegt schon auf dem Tresen</h2><p>Der erste Fall aus dem Spiel, vollständig und lösbar. Alle Befragten sagen hier noch die Wahrheit.</p></div>
+        <article class="akte">
+          <h3 class="reiter">Fall 001: Die verschwundene Partitur</h3>
+          <div class="blatt">
+            <div class="links">
+              <h4>Fallbericht</h4>
+              <p class="bericht">Eine Stunde vor dem Ball fehlt die handschriftliche Partitur. Der Kapellmeister durchsucht vergeblich alle Notenpulte. Gesucht wird die Person, die im Badehaus war.</p>
+              <h4>Grundriss <small>Linie = Nachbarräume, rot = Tatort</small></h4>
+              <ul class="plan"><li>Bootssteg</li><li class=tatort>Badehaus</li><li>Palmenterrasse</li></ul>
+              <h4>Hinweise und Aussagen</h4>
+              <ol class="aussagen">
+<li><img src="assets/art/gaeste/henrik_lindqvist.webp" alt="" width="56" height="56" loading="lazy"><p><b>Henrik Lindqvist</b>„Ich hatte entweder den Seidenhandschuh oder die Emaille-Taschenuhr bei mir.“</p></li>
+<li><img src="assets/art/gaeste/henrik_lindqvist.webp" alt="" width="56" height="56" loading="lazy"><p><b>Henrik Lindqvist</b>„Kaspar Bregenz war weder auf dem Bootssteg noch auf der Palmenterrasse.“</p></li>
+<li class="erz"><p><b>Erzähler</b>Vivienne Marchand hatte den Seidenhandschuh bei sich.</p></li>
+<li><img src="assets/art/gaeste/kaspar_bregenz.webp" alt="" width="56" height="56" loading="lazy"><p><b>Kaspar Bregenz</b>„Die Person auf der Palmenterrasse hatte den Seidenhandschuh nicht bei sich.“</p></li>
+              </ol>
+            </div>
+            <div class="rechts">
+              <p class="tipp" hidden>Klick auf ein Feld: leer, ✗, ✓. <button type="button" id="leeren">Gitter leeren</button></p>
+              <table class="gitter">
+<thead><tr><td></td><th colspan="3" scope="colgroup">Orte</th><th colspan="3" scope="colgroup">Gegenstände</th></tr>
+<tr><td></td><th scope="col"><span>Bootssteg</span></th><th scope="col"><span>Badehaus</span></th><th scope="col"><span>Palmenterrasse</span></th><th scope="col"><span>Emaille-Taschenuhr</span></th><th scope="col"><span>Seidenhandschuh</span></th><th scope="col"><span>Grammophonkurbel</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Kaspar Bregenz</th><td><button type="button" class="feld" data-paar="Kaspar Bregenz / Bootssteg" aria-label="Kaspar Bregenz / Bootssteg: leer"></button></td><td><button type="button" class="feld" data-paar="Kaspar Bregenz / Badehaus" aria-label="Kaspar Bregenz / Badehaus: leer"></button></td><td><button type="button" class="feld" data-paar="Kaspar Bregenz / Palmenterrasse" aria-label="Kaspar Bregenz / Palmenterrasse: leer"></button></td><td><button type="button" class="feld" data-paar="Kaspar Bregenz / Emaille-Taschenuhr" aria-label="Kaspar Bregenz / Emaille-Taschenuhr: leer"></button></td><td><button type="button" class="feld" data-paar="Kaspar Bregenz / Seidenhandschuh" aria-label="Kaspar Bregenz / Seidenhandschuh: leer"></button></td><td><button type="button" class="feld" data-paar="Kaspar Bregenz / Grammophonkurbel" aria-label="Kaspar Bregenz / Grammophonkurbel: leer"></button></td></tr>
+<tr><th scope="row">Vivienne Marchand</th><td><button type="button" class="feld" data-paar="Vivienne Marchand / Bootssteg" aria-label="Vivienne Marchand / Bootssteg: leer"></button></td><td><button type="button" class="feld" data-paar="Vivienne Marchand / Badehaus" aria-label="Vivienne Marchand / Badehaus: leer"></button></td><td><button type="button" class="feld" data-paar="Vivienne Marchand / Palmenterrasse" aria-label="Vivienne Marchand / Palmenterrasse: leer"></button></td><td><button type="button" class="feld" data-paar="Vivienne Marchand / Emaille-Taschenuhr" aria-label="Vivienne Marchand / Emaille-Taschenuhr: leer"></button></td><td><button type="button" class="feld" data-paar="Vivienne Marchand / Seidenhandschuh" aria-label="Vivienne Marchand / Seidenhandschuh: leer"></button></td><td><button type="button" class="feld" data-paar="Vivienne Marchand / Grammophonkurbel" aria-label="Vivienne Marchand / Grammophonkurbel: leer"></button></td></tr>
+<tr><th scope="row">Henrik Lindqvist</th><td><button type="button" class="feld" data-paar="Henrik Lindqvist / Bootssteg" aria-label="Henrik Lindqvist / Bootssteg: leer"></button></td><td><button type="button" class="feld" data-paar="Henrik Lindqvist / Badehaus" aria-label="Henrik Lindqvist / Badehaus: leer"></button></td><td><button type="button" class="feld" data-paar="Henrik Lindqvist / Palmenterrasse" aria-label="Henrik Lindqvist / Palmenterrasse: leer"></button></td><td><button type="button" class="feld" data-paar="Henrik Lindqvist / Emaille-Taschenuhr" aria-label="Henrik Lindqvist / Emaille-Taschenuhr: leer"></button></td><td><button type="button" class="feld" data-paar="Henrik Lindqvist / Seidenhandschuh" aria-label="Henrik Lindqvist / Seidenhandschuh: leer"></button></td><td><button type="button" class="feld" data-paar="Henrik Lindqvist / Grammophonkurbel" aria-label="Henrik Lindqvist / Grammophonkurbel: leer"></button></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="row">Emaille-Taschenuhr</th><td><button type="button" class="feld" data-paar="Emaille-Taschenuhr / Bootssteg" aria-label="Emaille-Taschenuhr / Bootssteg: leer"></button></td><td><button type="button" class="feld" data-paar="Emaille-Taschenuhr / Badehaus" aria-label="Emaille-Taschenuhr / Badehaus: leer"></button></td><td><button type="button" class="feld" data-paar="Emaille-Taschenuhr / Palmenterrasse" aria-label="Emaille-Taschenuhr / Palmenterrasse: leer"></button></td><td colspan="3"></td></tr>
+<tr><th scope="row">Seiden&shy;handschuh</th><td><button type="button" class="feld" data-paar="Seidenhandschuh / Bootssteg" aria-label="Seidenhandschuh / Bootssteg: leer"></button></td><td><button type="button" class="feld" data-paar="Seidenhandschuh / Badehaus" aria-label="Seidenhandschuh / Badehaus: leer"></button></td><td><button type="button" class="feld" data-paar="Seidenhandschuh / Palmenterrasse" aria-label="Seidenhandschuh / Palmenterrasse: leer"></button></td><td colspan="3"></td></tr>
+<tr><th scope="row">Grammophon&shy;kurbel</th><td><button type="button" class="feld" data-paar="Grammophonkurbel / Bootssteg" aria-label="Grammophonkurbel / Bootssteg: leer"></button></td><td><button type="button" class="feld" data-paar="Grammophonkurbel / Badehaus" aria-label="Grammophonkurbel / Badehaus: leer"></button></td><td><button type="button" class="feld" data-paar="Grammophonkurbel / Palmenterrasse" aria-label="Grammophonkurbel / Palmenterrasse: leer"></button></td><td colspan="3"></td></tr>
+</tbody></table>
+            </div>
+            <form id="anklage" hidden>
+              <fieldset><legend>Wer war im Badehaus?</legend><div class="wahl personen"><label><input type="radio" name="wer" value="kaspar_bregenz"><img src="assets/art/gaeste/kaspar_bregenz.webp" alt="" width="72" height="72" loading="lazy"><span>Kaspar Bregenz</span></label><label><input type="radio" name="wer" value="vivienne_marchand"><img src="assets/art/gaeste/vivienne_marchand.webp" alt="" width="72" height="72" loading="lazy"><span>Vivienne Marchand</span></label><label><input type="radio" name="wer" value="henrik_lindqvist"><img src="assets/art/gaeste/henrik_lindqvist.webp" alt="" width="72" height="72" loading="lazy"><span>Henrik Lindqvist</span></label></div></fieldset>
+              <fieldset><legend>Mit welchem Gegenstand?</legend><div class="wahl"><label><input type="radio" name="womit" value="taschenuhr"><span>Emaille-Taschenuhr</span></label><label><input type="radio" name="womit" value="seidenhandschuh"><span>Seidenhandschuh</span></label><label><input type="radio" name="womit" value="grammophonkurbel"><span>Grammophonkurbel</span></label></div></fieldset>
+              <div class="klage"><button type="submit">Anklage erheben</button>
+              <p id="urteil" role="status" data-fehlt="Wähle eine Person und einen Gegenstand." data-falsch="Das passt nicht zu den Aussagen. Sieh noch einmal ins Gitter."></p></div>
+            </form>
+            <details id="loesung"><summary>Auflösung lesen</summary>
+              <div><p class="stempel">Akte geschlossen</p><p><b>Kaspar Bregenz war im Badehaus, mit der Grammophonkurbel.</b> Kaspar Bregenz hat die eigene Partitur versteckt, aufgerollt um die Grammophonkurbel hinter Kabine drei. Der zweite Satz war nicht fertig, und das sollte niemand merken.</p></div>
+            </details>
+          </div>
+        </article>
+        <figure class="bild"><a href="assets/shots/fall1-de.webp"><img src="assets/shots/fall1-de.webp" alt="Fall 1 im Spiel: links Fallbericht, Grundriss und Aussagen, rechts das leere 3×3-Treppengitter" width="1920" height="1080" loading="lazy"></a><figcaption>So sieht derselbe Fall im Spiel aus. Beim ersten Mal führt es dich Schritt für Schritt durchs Gitter.</figcaption></figure>
       </div>
     </section>
 
-    <section id="screenshots" class="section">
+    <section class="luegen" id="screenshots">
       <div class="container">
-        <h2 class="section-heading">Einblicke ins Spiel</h2>
-        <p class="section-lead">
-          Aufnahmen aus dem laufenden Spiel: Hoteletagen, ein Einstiegsrätsel, ein Fall mit Lügenregel und die Auflösung.
-        </p>
-        <div class="shots-grid">
-          <figure class="shot-card">
-            <img src="assets/screenshots/shot_01_menu.png" alt="ParlorGrid Hauptmenü mit Fallauswahl" loading="lazy">
-            <figcaption>Fallauswahl im Hotel Marbrisa (DE/EN umschaltbar)</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="assets/screenshots/shot_02_case01.png" alt="Fall 1 im 3x3 Treppengitter" loading="lazy">
-            <figcaption>Der erste Fall führt Schritt für Schritt durchs Gitter</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="assets/screenshots/shot_03_case10.png" alt="Fall 64 im Logikgitter mit Lügenregel" loading="lazy">
-            <figcaption>Fall 64: Eine unschuldige Person lügt</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="assets/screenshots/shot_04_accuse.png" alt="Fall aufgeklärt" loading="lazy">
-            <figcaption>Fall aufgeklärt: wer es war und wer gelogen hat</figcaption>
-          </figure>
+        <div class="ansage"><h2>Ab Fall 7 wird gelogen</h2><p>Mal lügt genau eine Person, mal die schuldige, mal eine unschuldige, mal zwei zugleich. Die Regel steht in jeder Akte. In Fall 64 lügt eine unschuldige Person, und jede ihrer Aussagen ist falsch.</p></div>
+      </div>
+      <figure class="bild gross"><a href="assets/shots/fall64-de.webp"><img src="assets/shots/fall64-de.webp" alt="Fall 64, halb gelöst: vier Verdächtige, vier Orte, vier Gegenstände, vier Motive" width="1920" height="1080" loading="lazy"></a><figcaption>Fall 64, halb gelöst: vier Verdächtige, vier Orte, vier Gegenstände, vier Motive</figcaption></figure>
+      <div class="container annahme">
+        <figure class="bild"><a href="assets/shots/annahme-de.webp"><img src="assets/shots/annahme-de.webp" alt="Fall 64 mit der Annahme, dass Béatrice Fontaine lügt; Probemarkierungen farbig im Gitter" width="1920" height="1080" loading="lazy"></a></figure>
+        <div><h3>Was wäre, wenn sie lügt?</h3><p>Mit der Annahme-Funktion probierst du aus, was wäre, wenn jemand lügt. Deine Probezeichen stehen farbig im Gitter. Danach übernimmst du sie, verwirfst sie oder findest den Widerspruch.</p></div>
+      </div>
+    </section>
+
+    <section class="haus" id="haus">
+      <div class="container">
+        <div class="ansage"><h2>Sechs Etagen, vom Bootssteg bis zur Dachterrasse</h2><p>Jede Etage ist ein Kapitel. Die Gitter wachsen dabei von 3×3 auf 5×5. Zu jedem Fall gibt es eine Auflösung, und zwischendurch schreibt die Direktorin.</p></div>
+        <ol class="etagen" reversed>
+        <li><img src="assets/art/floor_6.webp" alt="" width="716" height="354" loading="lazy"><div><b>6</b><h3>Kupferkuppel &amp; Dachterrasse</h3><p>Das große Finale hoch über der nächtlichen Brandung.</p></div></li>
+        <li><img src="assets/art/floor_5.webp" alt="" width="716" height="354" loading="lazy"><div><b>5</b><h3>Orchester &amp; Galerie</h3><p>Abgesprochene Alibis und manchmal zwei Lügen zugleich.</p></div></li>
+        <li><img src="assets/art/floor_4.webp" alt="" width="716" height="354" loading="lazy"><div><b>4</b><h3>Suiten &amp; Loggia</h3><p>Hinter Flügeltüren lügt man höflich, meist für andere.</p></div></li>
+        <li><img src="assets/art/floor_3.webp" alt="" width="716" height="354" loading="lazy"><div><b>3</b><h3>Speisesaal &amp; Gewölbe</h3><p>Seltene Jahrgänge, doppelte Schlüssel und späte Gäste.</p></div></li>
+        <li><img src="assets/art/floor_2.webp" alt="" width="716" height="354" loading="lazy"><div><b>2</b><h3>Salons &amp; Promenade</h3><p>Vertrauliche Gespräche zwischen Rauchsalon und Telegrafenamt.</p></div></li>
+        <li><img src="assets/art/floor_1.webp" alt="" width="716" height="354" loading="lazy"><div><b>1</b><h3>Lobby &amp; Bootssteg</h3><p>Erste Spuren am Anleger und rund um die Rezeption.</p></div></li>
+        </ol>
+        <figure class="bild ganz"><a href="assets/shots/lobby-de.webp"><img src="assets/shots/lobby-de.webp" alt="Fallauswahl mit sechs Hoteletagen und dem Fall des Tages" width="1920" height="1080" loading="lazy"></a><figcaption>Die Fallauswahl im Spiel, umschaltbar zwischen Deutsch und Englisch</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="gaeste">
+      <h2 class="container">Zwölf Leute, die etwas gesehen haben</h2>
+      <ul>
+      <li><img src="assets/art/gaeste/henrik_lindqvist.webp" alt="" width="384" height="384" loading="lazy"><p><b>Henrik Lindqvist</b>Chefconcierge des Marbrisa seit der Eröffnung 1922.</p></li>
+      <li><img src="assets/art/gaeste/matteo_sarti.webp" alt="" width="384" height="384" loading="lazy"><p><b>Matteo Sarti</b>Nachtportier mit dem versiegelten Wachbuch.</p></li>
+      <li><img src="assets/art/gaeste/kaspar_bregenz.webp" alt="" width="384" height="384" loading="lazy"><p><b>Kaspar Bregenz</b>Kapellmeister des hauseigenen Salonorchesters.</p></li>
+      <li><img src="assets/art/gaeste/emilio_ferraro.webp" alt="" width="384" height="384" loading="lazy"><p><b>Emilio Ferraro</b>Sommelier des Grandhotels, Hüter des alten Kellers.</p></li>
+      <li><img src="assets/art/gaeste/tomasz_zielinski.webp" alt="" width="384" height="384" loading="lazy"><p><b>Tomasz Zieliński</b>Telegrafist der privaten Küstenstation am Westflügel.</p></li>
+      <li><img src="assets/art/gaeste/ines_castellano.webp" alt="" width="384" height="384" loading="lazy"><p><b>Inés Castellano</b>Architektin der neuen Küstenpromenade.</p></li>
+      <li><img src="assets/art/gaeste/celeste_moreau.webp" alt="" width="384" height="384" loading="lazy"><p><b>Céleste Moreau</b>Bühnensängerin aus Marseille, Stammgast in Suite 402.</p></li>
+      <li><img src="assets/art/gaeste/beatrice_fontaine.webp" alt="" width="384" height="384" loading="lazy"><p><b>Béatrice Fontaine</b>Kostümbildnerin aus Lyon für das Sommerfest.</p></li>
+      <li><img src="assets/art/gaeste/valentin_krueger.webp" alt="" width="384" height="384" loading="lazy"><p><b>Valentin Krüger</b>Uhrmacher aus Wien mit scharfem Blick für Details.</p></li>
+      <li><img src="assets/art/gaeste/margaux_delacroix.webp" alt="" width="384" height="384" loading="lazy"><p><b>Margaux Delacroix</b>Reisejournalistin mit Notizbuch und Plattenkamera.</p></li>
+      <li><img src="assets/art/gaeste/nadia_korsakova.webp" alt="" width="384" height="384" loading="lazy"><p><b>Nadia Korsakova</b>Porträtmalerin mit Sommeratelier über den Klippen.</p></li>
+      <li><img src="assets/art/gaeste/vivienne_marchand.webp" alt="" width="384" height="384" loading="lazy"><p><b>Vivienne Marchand</b>Botanikerin für seltene Küstenflora im Palmenhaus.</p></li>
+      </ul>
+    </section>
+
+    <section class="dachgitter container">
+      <div class="ansage"><h2>Ganz oben wird es eng im Gitter</h2></div>
+      <figure class="bild"><a href="assets/shots/fall110-de.webp"><img src="assets/shots/fall110-de.webp" alt="Fall 110 auf der 6. Etage: fünf Verdächtige, dazu Orte, Gegenstände, Uhrzeiten und Motive" width="1920" height="1080" loading="lazy"></a><figcaption>Fall 110 auf der 6. Etage: fünf Verdächtige, dazu Orte, Gegenstände, Uhrzeiten und Motive</figcaption></figure>
+      <div class="spalten"><p>Ein Klick setzt ✗, der nächste ✓, der dritte leert das Feld. Auf Wunsch füllt Auto-✗ den Rest der Reihe. Rückgängig und Wiederholen sind unbegrenzt, Hinweise lassen sich abhaken, und für Vermutungen gibt es Notizen.</p><p>Kommst du nicht weiter, nennt die Hilfe den nächsten Schritt und begründet ihn. Vier Schriftgrößen stehen zur Wahl. Du spielst mit Maus, Tastatur oder Gamepad.</p></div>
+      <div class="schluss">
+        <h2>Am Ende weißt du, wer es war und wer gelogen hat</h2>
+        <details><summary>Lösung von Fall 64 ansehen</summary><figure class="bild ganz"><a href="assets/shots/aufgeklaert-de.webp"><img src="assets/shots/aufgeklaert-de.webp" alt="Dialog „Fall aufgeklärt“ mit der schuldigen Person, der Auflösung und den falschen Aussagen" width="1920" height="1080" loading="lazy"></a><figcaption>Fall 64, aufgeklärt. Achtung, das Bild verrät die Lösung.</figcaption></figure></details>
+      </div>
+    </section>
+
+    <section class="abreise" id="release">
+      <div class="container">
+        <div class="rechnung">
+          <p class="briefkopf"><b>Hotel Marbrisa</b><span>1927</span></p>
+          <h2>Die Rechnung, bitte</h2>
+          <dl><div><dt>ParlorGrid, Einmalkauf (geplanter Preis)</dt><dd>7,99 €</dd></div><div><dt>120 Fälle in 6 Kapiteln</dt><dd>inklusive</dd></div><div><dt>Abo</dt><dd>keins</dd></div><div><dt>Werbung</dt><dd>keine</dd></div></dl>
+          <p>Eine Demo mit 10 Fällen gibt es dazu.</p>
+        </div>
+        <div class="schluessel">
+          <h2>Noch nicht erschienen</h2>
+          <p>ParlorGrid ist für Steam und den Microsoft Store in Vorbereitung.</p>
+          <ul class="anhaenger">
+          <!-- TODO-STEAM-URL: Sobald die Steam-Store-Seite live ist, diesen Platzhalter durch einen echten Link zur Steam-App-Seite ersetzen. -->
+          <li><span>Bald auf Steam</span> <em>In Vorbereitung</em></li>
+          <!-- TODO-MS-STORE-URL: Sobald die Microsoft-Store-Seite live ist, diesen Platzhalter durch einen echten Link ersetzen. -->
+          <li><span>Bald im Microsoft Store</span> <em>In Vorbereitung</em></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -178,10 +203,7 @@
     <div class="container footer-inner">
       <div>© 2026 ParlorGrid · Hotel Marbrisa 1927 · Werbefreies Einmalkauf-Spiel</div>
       <div class="footer-links">
-        <a href="impressum.html">Impressum</a>
-        <a href="privacy.html">Datenschutz</a>
-        <a href="mailto:mip@gmx.biz">Support: mip@gmx.biz</a>
-        <a href="en/index.html" hreflang="en" lang="en">English</a>
+        <a href="impressum.html">Impressum</a><a href="privacy.html">Datenschutz</a><a href="mailto:mip@gmx.biz">Support: mip@gmx.biz</a><a href="en/index.html" hreflang="en" lang="en">English</a>
       </div>
     </div>
   </footer>
