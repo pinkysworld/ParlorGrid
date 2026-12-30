@@ -55,6 +55,7 @@ h2 { font-size: clamp(1.7rem, 3.6vw, 2.7rem); }
 .zum-fall { display: inline-block; margin-top: 26px; padding: 13px 24px; background: var(--messing-hell); color: var(--nacht); text-decoration: none; }
 .zum-fall:hover { background: var(--creme); }
 .bald { list-style: none; margin: 26px 0 0; padding: 0; font: 0.93rem/1.6 var(--inter); display: grid; gap: 4px; }
+.bald a { color: inherit; font-weight: 600; }
 .bald em { font-style: normal; color: var(--messing-hell); }
 .bald em::before { content: "("; } .bald em::after { content: ")"; }
 
@@ -191,6 +192,7 @@ summary { cursor: pointer; padding: 6px 0; text-decoration: underline; text-unde
 .anhaenger li { position: relative; background: linear-gradient(#d9b45c, #b98f3a); color: #1a1408; padding: 16px 34px 16px 66px; border-radius: 40px 8px 8px 40px; min-width: 300px; line-height: 1.4; }
 .anhaenger li::before { content: ""; position: absolute; left: 22px; top: 50%; width: 22px; height: 22px; margin-top: -11px; border-radius: 50%; background: #2b1d13; box-shadow: 0 0 0 4px #8a6a23; }
 .anhaenger span { display: block; font-size: 1.1rem; }
+.anhaenger a { display: block; font-size: 1.1rem; font-weight: 600; color: inherit; }
 .anhaenger em { font: 0.9rem/1.4 var(--inter); }
 
 /* Rechtsseiten */

@@ -22,5 +22,5 @@ Danach im Browser `http://localhost:8000/` (DE) oder `http://localhost:8000/en/`
 
 ## Hinweise vor Veröffentlichung / Pre-Launch TODOs
 
-1. In `index.html` und `en/index.html` die Kommentare `TODO-STEAM-URL` und `TODO-MS-STORE-URL` durch die finalen Store-Links ersetzen.
+1. In `index.html` und `en/index.html` die Kommentare `TODO-STEAM-URL` durch den Steam-Link ersetzen (Microsoft Store ist seit 30.12.2026 verlinkt).
 2. In `impressum.html` und `privacy.html` die vollständigen Anbieter- und Hosting-Angaben ergänzen.
