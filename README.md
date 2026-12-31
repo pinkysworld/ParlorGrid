@@ -10,7 +10,7 @@ Statische Landingpage (GitHub Pages) und Steamworks-Store-Paket für **ParlorGri
 - `assets/art/`, `assets/shots/` — Bilder und Bildschirmfotos aus dem Spiel (WebP)
 - `impressum.html`, `privacy.html` — Platzhalter-Seiten mit TODO-Hinweisen (`mip@gmx.biz`)
 - `assets/` — Icon, Favicons (`favicon.ico`, `favicon.png`, `apple-touch-icon.png`), Open-Graph-Bild (`og-image.png`, 1200×630) und Spiel-Screenshots (`assets/screenshots/`)
-- `steam/` — Store-Texte (`STORE_TEXTE.md`, DE/EN) und gerenderte Steamworks-Kapselbilder (`header.png`, `small.png`, `main.png`, `vertical.png`, `library_capsule.png`, `library_hero.png`, `logo.png`)
+- `steam/` — gerenderte Steamworks-Kapselbilder (`header.png`, `small.png`, `main.png`, `vertical.png`, `library_capsule.png`, `library_hero.png`, `logo.png`)
 
 ## Lokale Vorschau / Local Preview
 
