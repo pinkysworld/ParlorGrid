@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Play ParlorGrid</title>
+  <meta name="description" content="How to play ParlorGrid: fill in the grid, read the clues correctly and expose the liars. With Case 1 step by step, tips and controls.">
+  <link rel="canonical" href="https://minh.systems/ParlorGrid/en/guide.html">
+  <link rel="alternate" hreflang="de" href="https://minh.systems/ParlorGrid/anleitung.html">
+  <link rel="alternate" hreflang="en" href="https://minh.systems/ParlorGrid/en/guide.html">
+  <link rel="alternate" hreflang="fr" href="https://minh.systems/ParlorGrid/fr/guide.html">
+  <link rel="alternate" hreflang="es" href="https://minh.systems/ParlorGrid/es/guide.html">
+  <link rel="alternate" hreflang="it" href="https://minh.systems/ParlorGrid/it/guide.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://minh.systems/ParlorGrid/pt-br/guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://minh.systems/ParlorGrid/en/guide.html">
+  <meta property="og:url" content="https://minh.systems/ParlorGrid/en/guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="How to Play ParlorGrid">
+  <meta property="og:description" content="How to play ParlorGrid: fill in the grid, read the clues correctly and expose the liars. With Case 1 step by step, tips and controls.">
+  <meta property="og:image" content="https://minh.systems/ParlorGrid/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../assets/favicon.png" sizes="64x64">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="index.html"><img class="brand-icon" src="../assets/icon.png" alt="" width="36" height="36"><span class="brand-name">ParlorGrid</span></a>
+      <nav class="nav-links sprachen" aria-label="Language"><a href="../anleitung.html" hreflang="de" lang="de">Deutsch</a><span class="active" aria-current="true">English</span><a href="../fr/guide.html" hreflang="fr" lang="fr">Français</a><a href="../es/guide.html" hreflang="es" lang="es">Español</a><a href="../it/guide.html" hreflang="it" lang="it">Italiano</a><a href="../pt-br/guide.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></nav>
+    </div>
+  </header>
+  <main class="legal-card anleitung">
+<h1>How to Play ParlorGrid</h1>
+<p>Who was where, and with what? You record in the grid what the statements reveal until only one solution is left. This guide explains the rules, solves the first case step by step and helps when you are stuck.</p>
+<p><a href="index.html#fall">Play Case 1 in your browser</a></p>
+<nav class="inhalt" aria-label="Contents"><ul><li><a href="#goal">The goal</a></li><li><a href="#grid">The grid</a></li><li><a href="#case1">Case 1, step by step</a></li><li><a href="#clues">Reading the clues</a></li><li><a href="#lies">When people lie</a></li><li><a href="#suppose">Testing a supposition</a></li><li><a href="#tips">When you are stuck</a></li><li><a href="#medals">Medals</a></li><li><a href="#controls">Controls</a></li><li><a href="#faq">Common questions</a></li></ul></nav>
+<section id="goal">
+<h2>The goal</h2>
+<p>Each suspect goes with exactly one location and exactly one item, and in larger cases also with one time and one motive. No entry is used twice.</p>
+<p>The case report tells you who to look for, such as “the person who was in the Bathhouse”. Once you know who that is, make your accusation. Every case can be solved without guessing.</p>
+</section>
+<section id="grid">
+<h2>The grid</h2>
+<p>Every cell stands for a pair, such as “Kaspar Bregenz and Bathhouse”. ✗ means they do not go together. ✓ means they do.</p>
+<ul><li>One click places ✗, the next ✓, the third clears the cell.</li><li>A right-click places ✗ at once. Hold the mouse button and drag to draw a whole line of ✗.</li><li>After a ✓, the game fills the rest of the row and column with ✗. You can turn this off in the settings.</li></ul>
+<p>The grid is shaped like a staircase so that locations and items also meet directly. That is where clues without a name go.</p>
+</section>
+<section id="case1">
+<h2>Case 1, step by step</h2>
+<p>Careful, this is the solution. Nobody lies in the first case. You are looking for the person who was in the Bathhouse.</p>
+<ol><li>“Vivienne Marchand carried the Silk Evening Glove.” That is a ✓, so the other two did not have it.</li><li>Henrik carried “either the Silk Evening Glove or the Enamel Pocket Watch”. The glove is taken, so he had the watch. That leaves the gramophone crank for Kaspar.</li><li>Kaspar was “neither on the Boat Pier nor on the Palm Terrace”. Only the Bathhouse is left, and you have found the person you are looking for.</li><li>The person on the Palm Terrace did not carry the glove. So Vivienne was not there but on the Boat Pier. That leaves the Palm Terrace for Henrik.</li></ol>
+<table class="gitter fertig"><caption>The finished grid of Case 1</caption><thead><tr><td></td><th colspan="3" scope="colgroup">Locations</th><th colspan="3" scope="colgroup">Items</th></tr>
+<tr><td></td><th scope="col"><span>Boat Pier</span></th><th scope="col"><span>Bathhouse</span></th><th scope="col"><span>Palm Terrace</span></th><th scope="col"><span>Enamel Pocket Watch</span></th><th scope="col"><span>Silk Evening Glove</span></th><th scope="col"><span>Gramophone Crank</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Kaspar Bregenz</th><td class="nein">✗</td><td class="ja">✓</td><td class="nein">✗</td><td class="nein">✗</td><td class="nein">✗</td><td class="ja">✓</td></tr>
+<tr><th scope="row">Vivienne Marchand</th><td class="ja">✓</td><td class="nein">✗</td><td class="nein">✗</td><td class="nein">✗</td><td class="ja">✓</td><td class="nein">✗</td></tr>
+<tr><th scope="row">Henrik Lindqvist</th><td class="nein">✗</td><td class="nein">✗</td><td class="ja">✓</td><td class="ja">✓</td><td class="nein">✗</td><td class="nein">✗</td></tr>
+</tbody><tbody>
+<tr><th scope="row">Enamel Pocket Watch</th><td class="nein">✗</td><td class="nein">✗</td><td class="ja">✓</td><td colspan="3"></td></tr>
+<tr><th scope="row">Silk Evening Glove</th><td class="ja">✓</td><td class="nein">✗</td><td class="nein">✗</td><td colspan="3"></td></tr>
+<tr><th scope="row">Gramo&shy;phone Crank</th><td class="nein">✗</td><td class="ja">✓</td><td class="nein">✗</td><td colspan="3"></td></tr>
+</tbody></table>
+<p>Accusation: Kaspar Bregenz, with the gramophone crank.</p>
+</section>
+<section id="clues">
+<h2>Reading the clues</h2>
+<dl><dt>Either … or</dt><dd>Exactly one of the two is true, never both.</dd><dt>Neither … nor</dt><dd>Both are false. That gives you two ✗ at once.</dd><dt>In a room adjacent to</dt><dd>The lines on the floor plan in the case report show which rooms are adjacent. A room is never adjacent to itself.</dd><dt>Earlier, later</dt><dd>This is only about the order. Whoever was seen earlier cannot go with the last time slot.</dd><dt>Immediately after</dt><dd>The next time slot in the grid, with no gap in between.</dd><dt>If …, then …</dt><dd>The second part only has to hold when the first part is true. If the first part is false, the sentence tells you nothing.</dd><dt>Exactly one of these statements is true</dt><dd>One is true and the other false. Once you know one, you know both.</dd></dl>
+</section>
+<section id="lies">
+<h2>When people lie</h2>
+<p>From Case 7 on, people lie. A liar never tells the truth: every statement they make is false, and you may mark the opposite. The narrator never lies. The rule for each case is shown above the clues:</p>
+<ul><li>One person lies. Whether they are also the culprit is left open.</li><li>The culprit lies. Everything the case report says about the crime then belongs to them too.</li><li>An innocent person lies. Nothing in the case report about the crime belongs to them.</li><li>Two people lie. Everyone else tells the truth.</li></ul>
+<p>Reversing a statement means the exact opposite: “neither A nor B” becomes “A or B”. “Either A or B” becomes “neither of them”.</p>
+</section>
+<section id="suppose">
+<h2>Testing a supposition</h2>
+<p>Not sure who is lying? Choose “Suppose” and pick a person. Mark whatever would follow. These marks are blue, and one click drops them all.</p>
+<p>If you run into a contradiction, such as a row with no free cell, that person is honest. This way you rule out one after the other. The game does not check whether your contradiction is real.</p>
+</section>
+<section id="tips">
+<h2>When you are stuck</h2>
+<ul><li>Start with the solid clues: direct matches and everything the narrator says.</li><li>Carry over what you know. If Vivienne goes with the glove, and the glove does not go with the terrace, then neither does Vivienne.</li><li>Count the free cells. If only one is left in a row, it gets a ✓.</li><li>Read old clues again. After a few new ✗ they often tell you more than before.</li><li>With liars: look for two statements that contradict each other. At least one of them is a lie.</li></ul>
+<p>“Hint” gives you the next step and explains it. “Check Grid” tells you whether something is wrong, but not where.</p>
+</section>
+<section id="medals">
+<h2>Medals</h2>
+<dl><dt>Gold</dt><dd>Solved without hints, checks or wrong accusations.</dd><dt>Silver</dt><dd>Up to three points: hints and checks count one each, a wrong accusation counts two.</dd><dt>Bronze</dt><dd>Everything else. Solved is solved.</dd></dl>
+</section>
+<section id="controls">
+<h2>Controls</h2>
+<table class="tasten"><thead><tr><th scope="col">Action</th><th scope="col">Keyboard</th><th scope="col">Gamepad</th></tr></thead><tbody>
+<tr><th scope="row">Move between cells</th><td>↑ ↓ ← →</td><td>D-pad</td></tr>
+<tr><th scope="row">Cell: empty, ✗, ✓</th><td>Space</td><td>A</td></tr>
+<tr><th scope="row">Place ✗</th><td>X</td><td>X</td></tr>
+<tr><th scope="row">Undo</th><td>U, Ctrl+Z</td><td>LB</td></tr>
+<tr><th scope="row">Redo</th><td>R, Ctrl+Y</td><td>RB</td></tr>
+<tr><th scope="row">Hint</th><td>H</td><td>Select</td></tr>
+<tr><th scope="row">Check grid</th><td>C</td><td>–</td></tr>
+<tr><th scope="row">Suppose</th><td>A</td><td>L3</td></tr>
+<tr><th scope="row">Make accusation</th><td>Enter</td><td>Y</td></tr>
+<tr><th scope="row">Go to the toolbar</th><td>T</td><td>Start</td></tr>
+</tbody></table>
+<p>You can change keys and buttons in the settings under “Controls”.</p>
+</section>
+<section id="faq">
+<h2>Common questions</h2>
+<dl><dt>How do I reach the next floor?</dt><dd>Solve 10 of the 20 cases on a floor and the next one opens.</dd><dt>What is the Daily Case?</dt><dd>A separate case for every day. Missed cases from the current year are in the archive; only a case solved on its own day counts toward your streak.</dd><dt>Can I make the text larger?</dt><dd>Yes, up to 150% in the settings. You can also reduce motion there and have the grid and clues read aloud.</dd><dt>Which languages are there?</dt><dd>German and English. You can switch in the settings.</dd><dt>Something not working?</dt><dd>Write to <a href="mailto:mip@gmx.biz">mip@gmx.biz</a>. Please include the case number and your system.</dd></dl>
+</section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Minh Nguyen Studios · Michel Nguyen<br>Microsoft, Microsoft Store and Windows are trademarks of the Microsoft group of companies.</div>
+      <div class="footer-links"><a href="index.html">Home</a><a href="imprint.html">Imprint</a><a href="privacy.html">Privacy</a><a href="mailto:mip@gmx.biz">mip@gmx.biz</a></div>
+    </div>
+  </footer>
+</body>
+</html>

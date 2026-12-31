@@ -242,3 +242,24 @@ summary { cursor: pointer; padding: 6px 0; text-decoration: underline; text-unde
 .store-knoepfe a { display: block; line-height: 0; }
 .store-knoepfe img { height: 50px; width: auto; }
 .store-knoepfe .steam-bald { margin: 0; font: 0.93rem/1.6 var(--inter); }
+
+/* Anleitung */
+.sprachen .active { color: var(--messing-hell); }
+.mehr { margin: 34px 0 0; }
+.anleitung h2 { font-size: 1.6rem; margin-top: 52px; }
+.anleitung section { scroll-margin-top: 20px; }
+.anleitung li { margin: 8px 0; }
+.anleitung dt { margin-top: 16px; color: #6e5317; }
+.anleitung dd { margin: 2px 0 0; }
+.inhalt { border: solid #8a6a2380; border-width: 1px 0; margin-top: 30px; padding: 6px 0; }
+.inhalt ul { list-style: none; margin: 0; padding: 0; columns: 2; }
+.inhalt li { margin: 0; padding: 5px 0; break-inside: avoid; }
+.fertig { margin: 28px 0; }
+.fertig caption { caption-side: bottom; padding-top: 10px; text-align: left; color: #55503f; }
+.fertig .ja, .fertig .nein { height: 42px; text-align: center; font-size: 1.3rem; color: var(--rot); }
+.fertig tbody .ja:not([colspan]) { color: var(--gruen); background: #dcecd9; }
+.tasten { width: 100%; border-collapse: collapse; font: 0.92rem/1.45 var(--inter); }
+.tasten th, .tasten td { text-align: left; font-weight: 400; padding: 9px 10px 9px 0; border-bottom: 1px solid #1c243833; vertical-align: top; }
+.tasten thead th { color: #6e5317; }
+@media (max-width: 620px) { .legal-card { margin: 20px 0; } .inhalt ul { columns: 1; } .inhalt li { padding: 9px 0; } .fertig thead th[scope=col] { height: 150px; } }
+@media (max-width: 380px) { .plan { font-size: 0.72rem; } .plan li { padding: 10px 3px; min-width: 0; } }

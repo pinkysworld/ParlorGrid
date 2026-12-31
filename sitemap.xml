@@ -2,4 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://minh.systems/ParlorGrid/</loc></url>
   <url><loc>https://minh.systems/ParlorGrid/en/</loc></url>
+  <url><loc>https://minh.systems/ParlorGrid/anleitung.html</loc></url>
+  <url><loc>https://minh.systems/ParlorGrid/en/guide.html</loc></url>
+  <url><loc>https://minh.systems/ParlorGrid/fr/guide.html</loc></url>
+  <url><loc>https://minh.systems/ParlorGrid/es/guide.html</loc></url>
+  <url><loc>https://minh.systems/ParlorGrid/it/guide.html</loc></url>
+  <url><loc>https://minh.systems/ParlorGrid/pt-br/guide.html</loc></url>
 </urlset>
